@@ -1,0 +1,16 @@
+To run the command we use node <file_name>. You need to make sure that node is installed in your computer.
+how to check : node --version
+
+Part 1 -> js fundamentals
+Part 2 -> functions and scope
+Part 3 -> Array and Objects
+Part 4 -> Advanced Javascript
+Part 5 -> XML, E4X & JXON
+Part 6 -> Adobe Campaign arch
+Part 7 -> ACC js env
+Part 8 -> QueryRef api
+Part 9 -> Database and operations
+Part 10 -> Workflow automation
+Part 11 -> Campaign delivery and integrations
+Part 12 -> Real world projects
+
