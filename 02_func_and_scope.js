@@ -168,6 +168,29 @@ function showInnerCanReadOuter() {
 
 showInnerCanReadOuter();
 
+// ---------------------------------------------------------------------------
+// easy example of scope
+
+console.log("--- 5.1 Scope ---");
+
+var saurav = "good boy";
+
+function add(a, b){
+  var sum = a+b;
+  
+  if(sum > 5){
+    let pragati = "naughty girl"; // let is only available within the if block
+    console.log(pragati);
+    pragati = "very naughty girl"; 
+    console.log(pragati);
+  }
+  
+  console.log(sum); // sum is available within the function
+  console.log(saurav); // js will try to find saurav variable in the function scope, if not found, it will look for it in the global scope
+}
+
+console.log(add(3,3)); // 6
+
 
 // ---------------------------------------------------------------------------
 // 6. Variable hoisting
@@ -316,3 +339,4 @@ console.log(applyLabel("John", undefined, safeLabel));
 // logInfo(vars.total);
 //
 // vars.total is what the next activity can read, as $(vars/@total).
+
